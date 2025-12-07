@@ -92,6 +92,9 @@ if($_SERVER["REQUEST_METHOD"] === "POST"){
           <input type="submit" value="Se Connecter" class="inp2">
           </form>
         <?php if(isset($erreur)) echo "<p style='color:red;text-align: center;margin-top: 10px;'>$erreur</p>" ; ?>
+        <p style="text-align: center; margin-top: 15px;">
+            <a href="autres/inscription.php" class="btn-inscrire">Créer un compte</a>
+        </p>
     </div>
 </body>
 </html>
